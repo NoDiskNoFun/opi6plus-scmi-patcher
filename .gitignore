@@ -1,0 +1,7 @@
+*.bin
+*.aml
+*.dsl
+*.pem
+*.der
+edk2-non-osi/
+__pycache__/
